@@ -1,4 +1,4 @@
-import { Box, Drawer, Paper, Stack, Title } from "@mantine/core"
+import { Box, Drawer, FocusTrap, Paper, Stack, Title } from "@mantine/core"
 import { useMediaQuery } from "@mantine/hooks"
 import { useDrag } from "@use-gesture/react"
 import { useEffect, useRef, useState } from "react"
@@ -274,6 +274,7 @@ export function DeityPanel({
         duration: 400,
       }}
     >
+      <FocusTrap.InitialFocus />
       <PanelHeader
         selectedInscription={selectedInscription}
         onClose={onClose}

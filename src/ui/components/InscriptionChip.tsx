@@ -39,6 +39,7 @@ export function InscriptionChip({
 
   return (
     <Button
+      onMouseDown={(event) => event.preventDefault()}
       onClick={onClick}
       variant="light"
       radius="xl"
