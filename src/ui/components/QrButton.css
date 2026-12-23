@@ -1,0 +1,48 @@
+.qr-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: 100%;
+  min-height: 44px;
+  background: transparent;
+  color: var(--bronze-text);
+  border: 1px solid var(--border-primary);
+  border-radius: 22px;
+  padding: 8px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+.qr-trigger svg {
+  flex-shrink: 0;
+}
+.qr-trigger:focus-visible,
+.qr-trigger:hover {
+  background: rgb(201 168 118 / 14%);
+}
+.qr-card,
+.qr-card .qr-header {
+  background: #17130f;
+  color: #f4e6d3;
+}
+.qr-card {
+  border: 1px solid var(--border-primary);
+  border-radius: 18px;
+}
+.qr-card .qr-title {
+  font-size: 19px;
+  color: #e6c796;
+}
+.qr-card .qr-close {
+  color: inherit;
+  min-width: 44px;
+  min-height: 44px;
+}
+.qr-card .qr-close:hover {
+  background: rgb(201 168 118 / 14%);
+}
+.qr-symbol {
+  width: min(100%, 320px, 60dvh);
+  height: auto;
+  border-radius: 8px;
+}

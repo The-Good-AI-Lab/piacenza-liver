@@ -3,9 +3,7 @@ import { useMediaQuery } from "@mantine/hooks"
 import { IconArrowLeft } from "@tabler/icons-react"
 import { Fragment, useEffect, useMemo, useState } from "react"
 import { useTranslation } from "react-i18next"
-import { useNavigate } from "react-router-dom"
-import YAML from "yaml"
-import { buildLiverDataset } from "../../data/LiverDataset"
+import { useHref, useNavigate } from "react-router-dom"
 import { buildLocalizedPath, getLocalePrefix } from "../../i18n/localeRouting"
 import { getInscriptionHash, setAboutHash } from "../../navigation"
 import type { Inscription, LiverGod } from "../../scene/LiverData"
@@ -202,7 +200,9 @@ export function InscriptionExploration() {
   const { t: tLiverData } = useTranslation("liverData")
   const navigate = useNavigate()
   const localePrefix = getLocalePrefix(i18n.language)
-  const inscriptionsPath = buildLocalizedPath("/inscriptions", localePrefix)
+  const inscriptionsPath = useHref(
+    buildLocalizedPath("/inscriptions", localePrefix),
+  )
   const homePath = buildLocalizedPath("/", localePrefix)
   const isCompactLayout = useMediaQuery("(max-width: 640px)")
   const deityLookup = useMemo(() => {
@@ -431,21 +431,6 @@ export function InscriptionExploration() {
     navigate(`${homePath}${getInscriptionHash(inscription.id)}`)
   }
 
-  const handleDownloadYAML = () => {
-    const data = buildLiverDataset(tLiverData)
-
-    const yamlContent = YAML.stringify(data)
-    const blob = new Blob([yamlContent], { type: "application/x-yaml" })
-    const url = URL.createObjectURL(blob)
-    const a = document.createElement("a")
-    a.href = url
-    a.download = "piacenza-liver-dataset.yaml"
-    document.body.appendChild(a)
-    a.click()
-    document.body.removeChild(a)
-    URL.revokeObjectURL(url)
-  }
-
   const inscriptionsByGroup = Object.values(liverGroups).map((group) => ({
     group,
     inscriptions: liverInscriptions.filter((ins) =>
@@ -498,13 +483,6 @@ export function InscriptionExploration() {
           wrap="wrap"
           className="exploration-header-actions"
         >
-          <InteractionButton
-            onClick={handleDownloadYAML}
-            size="md"
-            variant="outline"
-          >
-            {tCommon("buttons.downloadDataset")}
-          </InteractionButton>
           <InteractionButton
             onClick={() => setBibliographyOpened(true)}
             size="md"

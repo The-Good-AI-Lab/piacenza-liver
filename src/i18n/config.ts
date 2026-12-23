@@ -68,8 +68,9 @@ i18n
     detection: {
       order: ["path", "localStorage", "navigator"],
       caches: ["localStorage"],
-      lookupLocalStorage: "i18nextLng",
-      lookupFromPathIndex: 0,
+      lookupLocalStorage: "piacenza-liver-language",
+      lookupFromPathIndex: import.meta.env.BASE_URL.split("/").filter(Boolean)
+        .length,
       convertDetectedLanguage: (lng: string) => {
         const normalized = lng.toLowerCase().replace("_", "-")
         if (languageMap[normalized]) {

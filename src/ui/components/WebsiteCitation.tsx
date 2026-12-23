@@ -1,5 +1,6 @@
 import { Text } from "@mantine/core"
 import { useTranslation } from "react-i18next"
+import { QrButton } from "./QrButton"
 import "./WebsiteCitation.css"
 
 interface WebsiteCitationProps {
@@ -30,6 +31,7 @@ export function WebsiteCitation({ variant = "default" }: WebsiteCitationProps) {
           year: currentYear,
         })}
       </pre>
+      <QrButton label="piacenzaliver.com" value="https://piacenzaliver.com/" />
       <Text component="p" className="website-citation-sigla">
         {t("howToCite.sigla")}
       </Text>

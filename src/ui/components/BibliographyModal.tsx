@@ -7,22 +7,11 @@ import { WebsiteCitation } from "./WebsiteCitation"
 import "./BibliographyModal.css"
 
 function BibliographyEntryLine({ entry }: { entry: BibEntry }) {
-  const titleNode = entry.url ? (
-    <a
-      className="bib-title-link"
-      href={entry.url}
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      {entry.title}
-    </a>
-  ) : (
-    <span className="bib-title-text">{entry.title}</span>
-  )
   return (
     <li className="bib-entry">
       <span className="bib-author">{entry.authors}</span>
-      <span className="bib-year"> ({entry.year}).</span> {titleNode}
+      <span className="bib-year"> ({entry.year}).</span>{" "}
+      <span className="bib-title-text">{entry.title}</span>
       {entry.venue ? <span className="bib-venue">. {entry.venue}</span> : null}
       {entry.pages ? <span className="bib-pages">, {entry.pages}</span> : null}
       <span>.</span>

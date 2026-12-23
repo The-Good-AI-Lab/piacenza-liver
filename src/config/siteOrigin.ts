@@ -1,1 +1,1 @@
-export const SITE_ORIGIN = "https://piacenzaliver.com"
+export const SITE_ORIGIN = "https://the-good-ai-lab.github.io/piacenza-liver"

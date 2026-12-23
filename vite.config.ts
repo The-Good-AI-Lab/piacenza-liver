@@ -95,6 +95,7 @@ const inscriptionPoseWriter = {
 }
 
 export default defineConfig({
+  base: "/piacenza-liver/",
   assetsInclude: ["**/*.obj"],
   plugins: [
     react(),
@@ -106,51 +107,17 @@ export default defineConfig({
       workbox: {
         maximumFileSizeToCacheInBytes: 150 * 1024 * 1024,
         globPatterns: [
-          "**/*.{js,css,html,ico,png,svg,json,txt,woff2,jpg,jpeg,obj,xml}",
+          "**/*.{js,css,html,ico,png,svg,json,txt,woff2,jpg,jpeg,obj,xml,webmanifest}",
         ],
+        navigateFallback: "/piacenza-liver/index.html",
         navigateFallbackDenylist: [
-          /^\/sitemap\.xml$/,
-          /^\/robots\.txt$/,
-          /^\/llms\.txt$/,
+          /^\/piacenza-liver\/sitemap\.xml$/,
+          /^\/piacenza-liver\/robots\.txt$/,
+          /^\/piacenza-liver\/llms\.txt$/,
         ],
         cleanupOutdatedCaches: true,
         skipWaiting: true,
         clientsClaim: true,
-        runtimeCaching: [
-          {
-            urlPattern: ({ url }) => url.pathname.endsWith(".obj"),
-            handler: "CacheFirst",
-            options: {
-              cacheName: "models",
-              expiration: {
-                maxEntries: 10,
-                maxAgeSeconds: 60 * 60 * 24 * 365,
-              },
-            },
-          },
-          {
-            urlPattern: ({ request }) => request.destination === "image",
-            handler: "CacheFirst",
-            options: {
-              cacheName: "images",
-              expiration: {
-                maxEntries: 80,
-                maxAgeSeconds: 60 * 60 * 24 * 365,
-              },
-            },
-          },
-          {
-            urlPattern: ({ request }) => request.destination === "font",
-            handler: "CacheFirst",
-            options: {
-              cacheName: "fonts",
-              expiration: {
-                maxEntries: 10,
-                maxAgeSeconds: 60 * 60 * 24 * 365,
-              },
-            },
-          },
-        ],
       },
     }),
   ],

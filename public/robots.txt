@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://piacenzaliver.com/sitemap.xml
+Sitemap: https://the-good-ai-lab.github.io/piacenza-liver/sitemap.xml

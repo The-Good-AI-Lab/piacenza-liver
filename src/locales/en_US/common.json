@@ -1,4 +1,9 @@
 {
+  "qr": {
+    "show": "Show QR code for {title}",
+    "scan": "Scan the code with your phone camera.",
+    "close": "Close QR code"
+  },
   "buttons": {
     "aboutLiver": "About the Liver",
     "exploreInscriptions": "Explore inscriptions",
@@ -62,6 +67,6 @@
     "maintainerRole": "Research and development",
     "artistRole": "3D reconstruction",
     "emailCta": "Email Lorenzo",
-    "repositoryCta": "Open GitHub"
+    "repositoryCta": "GitHub"
   }
 }

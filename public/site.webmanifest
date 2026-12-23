@@ -1,29 +1,29 @@
 {
   "name": "Piacenza Liver 3D",
   "short_name": "Piacenza Liver",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/piacenza-liver/",
+  "scope": "/piacenza-liver/",
   "icons": [
     {
-      "src": "/android-chrome-192x192.png",
+      "src": "/piacenza-liver/android-chrome-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/android-chrome-512x512.png",
+      "src": "/piacenza-liver/android-chrome-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
   ],
   "screenshots": [
     {
-      "src": "/homepage.png",
+      "src": "/piacenza-liver/homepage.png",
       "sizes": "1136x1010",
       "type": "image/png",
       "form_factor": "wide"
     },
     {
-      "src": "/homepage_vertical.png",
+      "src": "/piacenza-liver/homepage_vertical.png",
       "sizes": "750x988",
       "type": "image/png",
       "form_factor": "narrow"

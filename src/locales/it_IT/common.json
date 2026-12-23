@@ -1,4 +1,9 @@
 {
+  "qr": {
+    "show": "Mostra codice QR per {title}",
+    "scan": "Inquadra il codice con la fotocamera del tuo telefono.",
+    "close": "Chiudi codice QR"
+  },
   "buttons": {
     "aboutLiver": "Il Fegato",
     "exploreInscriptions": "Esplora le iscrizioni",
@@ -62,6 +67,6 @@
     "maintainerRole": "Ricerca e sviluppo",
     "artistRole": "Ricostruzione 3D",
     "emailCta": "Scrivi a Lorenzo",
-    "repositoryCta": "Apri GitHub"
+    "repositoryCta": "GitHub"
   }
 }

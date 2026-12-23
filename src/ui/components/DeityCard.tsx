@@ -1,6 +1,6 @@
 import { Group, Paper, Text, Title, Tooltip } from "@mantine/core"
 import { useTranslation } from "react-i18next"
-import { getDeitySources, getSourceUrl } from "../../data/Scholarship"
+import { getDeitySources } from "../../data/Scholarship"
 import {
   getGodInscriptionData,
   getGodReadingStatusInInscription,
@@ -262,23 +262,9 @@ export function DeityCard({
           </span>
           <span className="deity-sources-list">
             {sources.map((src, i) => {
-              const url = getSourceUrl(src)
-              const item = url ? (
-                <a
-                  className="deity-source-link"
-                  href={url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  title={url}
-                >
-                  {src}
-                </a>
-              ) : (
-                <span className="deity-source-text">{src}</span>
-              )
               return (
                 <span key={src} className="deity-source-item">
-                  {item}
+                  <span className="deity-source-text">{src}</span>
                   {i < sources.length - 1 ? (
                     <span className="deity-sources-sep">·</span>
                   ) : null}

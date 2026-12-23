@@ -1,9 +1,7 @@
-import { Anchor, Box, Divider, Text } from "@mantine/core"
+import { Box, Divider, Text } from "@mantine/core"
 import { useTranslation } from "react-i18next"
-import { FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa"
-import { FiMail } from "react-icons/fi"
-import { SiArtstation } from "react-icons/si"
 import { AppConfig } from "../../config/AppConfig"
+import { QrButton } from "./QrButton"
 import { WebsiteCitation } from "./WebsiteCitation"
 
 interface ContactDetailsProps {
@@ -26,22 +24,16 @@ export function ContactDetails({ mailtoUrl }: ContactDetailsProps) {
         </Box>
 
         <Box className="app-modal-actions contacts-action-group">
-          <Anchor
-            href={mailtoUrl}
+          <QrButton
+            value={mailtoUrl}
             className="app-modal-action app-modal-action-primary"
-          >
-            <FiMail size={16} />
-            {t("contactsModal.emailCta")}
-          </Anchor>
-          <Anchor
-            href={AppConfig.repositoryUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            label={t("contactsModal.emailCta")}
+          />
+          <QrButton
+            value={AppConfig.repositoryUrl}
             className="app-modal-action"
-          >
-            <FaGithub size={16} />
-            {t("contactsModal.repositoryCta")}
-          </Anchor>
+            label="GitHub"
+          />
         </Box>
       </Box>
 
@@ -54,24 +46,18 @@ export function ContactDetails({ mailtoUrl }: ContactDetailsProps) {
             {AppConfig.creator.name}
           </Text>
           <Box className="app-modal-actions contact-chip-row">
-            <Anchor
-              href={AppConfig.creator.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
+            <QrButton
+              value={AppConfig.creator.linkedin}
               className="app-modal-pill"
-            >
-              <FaLinkedin size={16} />
-              LinkedIn
-            </Anchor>
-            <Anchor
-              href={AppConfig.creator.github}
-              target="_blank"
-              rel="noopener noreferrer"
+              label="LinkedIn"
+              owner={AppConfig.creator.name}
+            />
+            <QrButton
+              value={AppConfig.creator.github}
               className="app-modal-pill"
-            >
-              <FaGithub size={16} />
-              GitHub
-            </Anchor>
+              label="GitHub"
+              owner={AppConfig.creator.name}
+            />
           </Box>
         </Box>
 
@@ -83,33 +69,24 @@ export function ContactDetails({ mailtoUrl }: ContactDetailsProps) {
             {AppConfig.tampieri.name}
           </Text>
           <Box className="app-modal-actions contact-chip-row contact-chip-row-inline">
-            <Anchor
-              href={AppConfig.tampieri.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
+            <QrButton
+              value={AppConfig.tampieri.linkedin}
               className="app-modal-pill"
-            >
-              <FaLinkedin size={16} />
-              LinkedIn
-            </Anchor>
-            <Anchor
-              href={AppConfig.tampieri.artstation}
-              target="_blank"
-              rel="noopener noreferrer"
+              label="LinkedIn"
+              owner={AppConfig.tampieri.name}
+            />
+            <QrButton
+              value={AppConfig.tampieri.artstation}
               className="app-modal-pill"
-            >
-              <SiArtstation size={16} />
-              ArtStation
-            </Anchor>
-            <Anchor
-              href={AppConfig.tampieri.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
+              label="ArtStation"
+              owner={AppConfig.tampieri.name}
+            />
+            <QrButton
+              value={AppConfig.tampieri.instagram}
               className="app-modal-pill"
-            >
-              <FaInstagram size={16} />
-              Instagram
-            </Anchor>
+              label="Instagram"
+              owner={AppConfig.tampieri.name}
+            />
           </Box>
         </Box>
       </Box>

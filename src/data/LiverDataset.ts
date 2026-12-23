@@ -53,7 +53,6 @@ export interface DatasetSourceRecord {
   title: string
   venue?: string
   pages?: string
-  url?: string
 }
 
 export interface DatasetDeity {
@@ -135,7 +134,6 @@ export function buildLiverDataset(t: TranslateFn): LiverDataset {
       title: entry.title,
       ...(entry.venue !== undefined ? { venue: entry.venue } : {}),
       ...(entry.pages !== undefined ? { pages: entry.pages } : {}),
-      ...(entry.url !== undefined ? { url: entry.url } : {}),
     }
   }
 
@@ -146,7 +144,7 @@ export function buildLiverDataset(t: TranslateFn): LiverDataset {
       totalZones: Object.keys(liverGroups).length,
       totalDeities: Object.keys(liverGods).length,
       creator: AppConfig.creator.name,
-      website: "https://piacenzaliver.com/",
+      website: "https://the-good-ai-lab.github.io/piacenza-liver/",
       corpusReferences: { ET: "Pa 4.2", TLE: "719" },
     },
     zones,

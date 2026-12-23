@@ -2,18 +2,18 @@
 > Interactive WebGL visualization of the Piacenza Liver with inscriptions, transcriptions, deity mappings, and interpretive notes.
 
 ## Pages
-- https://piacenzaliver.com/
-- https://piacenzaliver.com/en/
-- https://piacenzaliver.com/it/
-- https://piacenzaliver.com/inscriptions/
-- https://piacenzaliver.com/en/inscriptions/
-- https://piacenzaliver.com/it/inscriptions/
+- https://the-good-ai-lab.github.io/piacenza-liver/
+- https://the-good-ai-lab.github.io/piacenza-liver/en/
+- https://the-good-ai-lab.github.io/piacenza-liver/it/
+- https://the-good-ai-lab.github.io/piacenza-liver/inscriptions/
+- https://the-good-ai-lab.github.io/piacenza-liver/en/inscriptions/
+- https://the-good-ai-lab.github.io/piacenza-liver/it/inscriptions/
 
 ## Sitemap
-- https://piacenzaliver.com/sitemap.xml
+- https://the-good-ai-lab.github.io/piacenza-liver/sitemap.xml
 
 ## Data
-- https://piacenzaliver.com/data/inscriptions.yaml
+- https://the-good-ai-lab.github.io/piacenza-liver/data/inscriptions.yaml
 
 ## Source
 - https://github.com/rasnastudios/piacenza-liver

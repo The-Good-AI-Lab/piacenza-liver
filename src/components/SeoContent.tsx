@@ -92,12 +92,6 @@ export function SeoContent() {
           )
         })}
       </dl>
-
-      <p>
-        <a href="/inscriptions/">
-          Explore all {totalInscriptions} inscriptions
-        </a>
-      </p>
     </article>
   )
 }

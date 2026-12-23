@@ -50,7 +50,7 @@ export function App() {
       }}
     >
       <StrictMode>
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
           <MetaTags />
           <Routes>
             <Route path="/inscriptions" element={<InscriptionExploration />} />
